@@ -1,6 +1,7 @@
 data/
 __pycache__/
 *.pyc
-outputs/_chart.png
-outputs/*.parquet
+.pytest_cache/
+.venv/
 .DS_Store
+outputs/_chart_*.png

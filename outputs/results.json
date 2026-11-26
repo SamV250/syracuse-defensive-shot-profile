@@ -1,0 +1,1108 @@
+{
+  "adjusted": {
+    "geometry": {
+      "arc_radius": 22.50558573866411,
+      "baseline_y": -3.785244519461144,
+      "break_y": 6.293562947865387,
+      "corner_xc": 22.0,
+      "fit_arc_edge_std": 0.11089135507060141,
+      "hoop_x": 25.0,
+      "hoop_y": 1.5500000000000032,
+      "scale": 1.016237051325933,
+      "scale_from_arc": 1.016237051325933,
+      "scale_from_corner": 1.015368994323164
+    },
+    "main": {
+      "making": -0.019060677632646874,
+      "making_above_break3": 0.014711409820269923,
+      "making_above_break3_hi": 0.13432623736390611,
+      "making_above_break3_lo": -0.09815961020911952,
+      "making_corner3": -0.002563232615223881,
+      "making_corner3_hi": 0.26814672160487946,
+      "making_corner3_lo": -0.282419716064055,
+      "making_hi": 0.032012554777705295,
+      "making_lo": -0.06936467319072512,
+      "making_long_two": -0.1166562111278259,
+      "making_long_two_hi": 0.017293676980973727,
+      "making_long_two_lo": -0.24422756343931118,
+      "making_rim": 0.04310190029051985,
+      "making_rim_hi": 0.1183369606059943,
+      "making_rim_lo": -0.03544083334677238,
+      "making_short_two": -0.10060565322351657,
+      "making_short_two_hi": -0.022725652421653277,
+      "making_short_two_lo": -0.1804877793529009,
+      "n_games": 39,
+      "n_shots": 2335,
+      "n_team_seasons": 36,
+      "n_team_seasons_dropped": 0,
+      "selection": -0.03159020918535813,
+      "selection_hi": -0.013863628119233725,
+      "selection_lo": -0.04874176020699216,
+      "share_of_syr_fga_kept": 1.0,
+      "spec": "main (team-season, all seasons)",
+      "tilt_above_break3": 1.041959849365758,
+      "tilt_above_break3_hi": 1.1163516199136954,
+      "tilt_above_break3_lo": 0.9683522212633828,
+      "tilt_corner3": 0.3744762891864848,
+      "tilt_corner3_hi": 0.5403334126997201,
+      "tilt_corner3_lo": 0.2233281484726651,
+      "tilt_long_two": 1.021750037258513,
+      "tilt_long_two_hi": 1.2121169946873904,
+      "tilt_long_two_lo": 0.8686811142903641,
+      "tilt_rim": 0.9205346916804504,
+      "tilt_rim_hi": 1.0125279941157996,
+      "tilt_rim_lo": 0.825180536717559,
+      "tilt_short_two": 1.4507782642672615,
+      "tilt_short_two_hi": 1.6433728828290395,
+      "tilt_short_two_lo": 1.2779988196725707
+    },
+    "n_baseline_fga": 156759,
+    "n_syr_fga_total": 2335,
+    "n_syr_games_total": 39,
+    "specs": [
+      {
+        "making": -0.019060677632646874,
+        "making_above_break3": 0.014711409820269923,
+        "making_above_break3_hi": 0.13432623736390611,
+        "making_above_break3_lo": -0.09815961020911952,
+        "making_corner3": -0.002563232615223881,
+        "making_corner3_hi": 0.26814672160487946,
+        "making_corner3_lo": -0.282419716064055,
+        "making_hi": 0.032012554777705295,
+        "making_lo": -0.06936467319072512,
+        "making_long_two": -0.1166562111278259,
+        "making_long_two_hi": 0.017293676980973727,
+        "making_long_two_lo": -0.24422756343931118,
+        "making_rim": 0.04310190029051985,
+        "making_rim_hi": 0.1183369606059943,
+        "making_rim_lo": -0.03544083334677238,
+        "making_short_two": -0.10060565322351657,
+        "making_short_two_hi": -0.022725652421653277,
+        "making_short_two_lo": -0.1804877793529009,
+        "n_games": 39,
+        "n_shots": 2335,
+        "n_team_seasons": 36,
+        "n_team_seasons_dropped": 0,
+        "selection": -0.03159020918535813,
+        "selection_hi": -0.013863628119233725,
+        "selection_lo": -0.04874176020699216,
+        "share_of_syr_fga_kept": 1.0,
+        "spec": "main (team-season, all seasons)",
+        "tilt_above_break3": 1.041959849365758,
+        "tilt_above_break3_hi": 1.1163516199136954,
+        "tilt_above_break3_lo": 0.9683522212633828,
+        "tilt_corner3": 0.3744762891864848,
+        "tilt_corner3_hi": 0.5403334126997201,
+        "tilt_corner3_lo": 0.2233281484726651,
+        "tilt_long_two": 1.021750037258513,
+        "tilt_long_two_hi": 1.2121169946873904,
+        "tilt_long_two_lo": 0.8686811142903641,
+        "tilt_rim": 0.9205346916804504,
+        "tilt_rim_hi": 1.0125279941157996,
+        "tilt_rim_lo": 0.825180536717559,
+        "tilt_short_two": 1.4507782642672615,
+        "tilt_short_two_hi": 1.6433728828290395,
+        "tilt_short_two_lo": 1.2779988196725707
+      },
+      {
+        "making": -0.01872128891564015,
+        "making_above_break3": 0.004417634924006662,
+        "making_above_break3_hi": 0.1337659194741362,
+        "making_above_break3_lo": -0.11584051438655685,
+        "making_corner3": 0.008583500528565826,
+        "making_corner3_hi": 0.2908105379787571,
+        "making_corner3_lo": -0.2845619112486157,
+        "making_hi": 0.035082709060491594,
+        "making_lo": -0.07417653758096257,
+        "making_long_two": -0.14730019026999278,
+        "making_long_two_hi": 0.02521402974258133,
+        "making_long_two_lo": -0.3047955374908372,
+        "making_rim": 0.06719646731610979,
+        "making_rim_hi": 0.149134791598143,
+        "making_rim_lo": -0.018037429320010068,
+        "making_short_two": -0.10788629031212199,
+        "making_short_two_hi": -0.01827975476643952,
+        "making_short_two_lo": -0.19933652474924274,
+        "n_games": 32,
+        "n_shots": 1915,
+        "n_team_seasons": 29,
+        "n_team_seasons_dropped": 0,
+        "selection": -0.02371169827821677,
+        "selection_hi": -0.005283351308002457,
+        "selection_lo": -0.04117306624973554,
+        "share_of_syr_fga_kept": 1.0,
+        "spec": "season 2025-26 only",
+        "tilt_above_break3": 1.0288900562383927,
+        "tilt_above_break3_hi": 1.1131630475526904,
+        "tilt_above_break3_lo": 0.9468368052902371,
+        "tilt_corner3": 0.4178434719883747,
+        "tilt_corner3_hi": 0.6130768298982227,
+        "tilt_corner3_lo": 0.23096582199001384,
+        "tilt_long_two": 0.9124259246813348,
+        "tilt_long_two_hi": 1.0658814409616226,
+        "tilt_long_two_lo": 0.7714160846712845,
+        "tilt_rim": 0.971208733468135,
+        "tilt_rim_hi": 1.0626988871180727,
+        "tilt_rim_lo": 0.880158017580409,
+        "tilt_short_two": 1.4022332449612391,
+        "tilt_short_two_hi": 1.5911707040055014,
+        "tilt_short_two_lo": 1.2237900588718231
+      },
+      {
+        "making": -0.02060812856852278,
+        "making_above_break3": 0.05622512042164742,
+        "making_above_break3_hi": 0.3324061415878068,
+        "making_above_break3_lo": -0.21466752290664215,
+        "making_corner3": -0.10427717255230488,
+        "making_corner3_hi": NaN,
+        "making_corner3_lo": NaN,
+        "making_hi": 0.12902931926036618,
+        "making_lo": -0.14543411690506894,
+        "making_long_two": -0.01098731753414718,
+        "making_long_two_hi": 0.10705473750994333,
+        "making_long_two_lo": -0.13141054959193854,
+        "making_rim": -0.09063399925518584,
+        "making_rim_hi": 0.05525289462398987,
+        "making_rim_lo": -0.24076423569761052,
+        "making_short_two": -0.0674122110131004,
+        "making_short_two_hi": 0.05470459754249783,
+        "making_short_two_lo": -0.196591626969836,
+        "n_games": 7,
+        "n_shots": 420,
+        "n_team_seasons": 7,
+        "n_team_seasons_dropped": 0,
+        "selection": -0.06751246725006226,
+        "selection_hi": -0.030856816517210933,
+        "selection_lo": -0.10471011682999284,
+        "share_of_syr_fga_kept": 1.0,
+        "spec": "season 2026-27 only",
+        "tilt_above_break3": 1.0982206947057973,
+        "tilt_above_break3_hi": 1.2756676139823384,
+        "tilt_above_break3_lo": 0.9317689565480688,
+        "tilt_corner3": 0.19232845641289087,
+        "tilt_corner3_hi": 0.38819184876781065,
+        "tilt_corner3_lo": 0.02190953174526309,
+        "tilt_long_two": 1.7411108287392776,
+        "tilt_long_two_hi": 2.3938661842591213,
+        "tilt_long_two_lo": 1.289161081305119,
+        "tilt_rim": 0.7138129093437062,
+        "tilt_rim_hi": 0.9516565453000633,
+        "tilt_rim_lo": 0.472335782658122,
+        "tilt_short_two": 1.7226799691104953,
+        "tilt_short_two_hi": 2.4508995143913626,
+        "tilt_short_two_lo": 1.1669430710941653
+      },
+      {
+        "making": -0.019060677632646874,
+        "making_above_break3": 0.014711409820269923,
+        "making_above_break3_hi": 0.13357586100411237,
+        "making_above_break3_lo": -0.09662625867251701,
+        "making_corner3": -0.002563232615223881,
+        "making_corner3_hi": 0.26235677112534583,
+        "making_corner3_lo": -0.2720984084905291,
+        "making_hi": 0.03253526461443641,
+        "making_lo": -0.06840990759430032,
+        "making_long_two": -0.1166562111278259,
+        "making_long_two_hi": 0.021357423404287746,
+        "making_long_two_lo": -0.24790111179289082,
+        "making_rim": 0.04310190029051985,
+        "making_rim_hi": 0.11485714493230467,
+        "making_rim_lo": -0.03182416306251271,
+        "making_short_two": -0.10060565322351657,
+        "making_short_two_hi": -0.02299342929916046,
+        "making_short_two_lo": -0.1804535056144132,
+        "n_games": 39,
+        "n_shots": 2335,
+        "n_team_seasons": 36,
+        "n_team_seasons_dropped": 0,
+        "selection": -0.03159020918535813,
+        "selection_hi": -0.0153030560024415,
+        "selection_lo": -0.04825345826743947,
+        "share_of_syr_fga_kept": 1.0,
+        "spec": "min baseline shots = 50",
+        "tilt_above_break3": 1.041959849365758,
+        "tilt_above_break3_hi": 1.1191146470621816,
+        "tilt_above_break3_lo": 0.9669153775237846,
+        "tilt_corner3": 0.3744762891864848,
+        "tilt_corner3_hi": 0.5356063912970233,
+        "tilt_corner3_lo": 0.2259205426738054,
+        "tilt_long_two": 1.021750037258513,
+        "tilt_long_two_hi": 1.206882937722843,
+        "tilt_long_two_lo": 0.8679074629936568,
+        "tilt_rim": 0.9205346916804504,
+        "tilt_rim_hi": 1.013616803584313,
+        "tilt_rim_lo": 0.8257376538437968,
+        "tilt_short_two": 1.4507782642672615,
+        "tilt_short_two_hi": 1.6438559624495928,
+        "tilt_short_two_lo": 1.2762996605718964
+      },
+      {
+        "making": -0.019060677632646874,
+        "making_above_break3": 0.014711409820269923,
+        "making_above_break3_hi": 0.132867107722336,
+        "making_above_break3_lo": -0.091478759260711,
+        "making_corner3": -0.002563232615223881,
+        "making_corner3_hi": 0.2719670987148068,
+        "making_corner3_lo": -0.2805488884281269,
+        "making_hi": 0.03281800413256344,
+        "making_lo": -0.0672785124706351,
+        "making_long_two": -0.1166562111278259,
+        "making_long_two_hi": 0.017235621712518145,
+        "making_long_two_lo": -0.2461589214243265,
+        "making_rim": 0.04310190029051985,
+        "making_rim_hi": 0.11751612517758406,
+        "making_rim_lo": -0.03298677657328165,
+        "making_short_two": -0.10060565322351657,
+        "making_short_two_hi": -0.02007123415646335,
+        "making_short_two_lo": -0.18212612721630717,
+        "n_games": 39,
+        "n_shots": 2335,
+        "n_team_seasons": 36,
+        "n_team_seasons_dropped": 0,
+        "selection": -0.03159020918535813,
+        "selection_hi": -0.013805909496893606,
+        "selection_lo": -0.04832860192469449,
+        "share_of_syr_fga_kept": 1.0,
+        "spec": "min baseline shots = 100",
+        "tilt_above_break3": 1.041959849365758,
+        "tilt_above_break3_hi": 1.119016198537255,
+        "tilt_above_break3_lo": 0.9678637615372098,
+        "tilt_corner3": 0.3744762891864848,
+        "tilt_corner3_hi": 0.5352358748483971,
+        "tilt_corner3_lo": 0.22741670231750433,
+        "tilt_long_two": 1.021750037258513,
+        "tilt_long_two_hi": 1.1947225157992938,
+        "tilt_long_two_lo": 0.8636607444597534,
+        "tilt_rim": 0.9205346916804504,
+        "tilt_rim_hi": 1.0178812307607557,
+        "tilt_rim_lo": 0.8239400979605425,
+        "tilt_short_two": 1.4507782642672615,
+        "tilt_short_two_hi": 1.640783942660466,
+        "tilt_short_two_lo": 1.2777247800859526
+      },
+      {
+        "making": -0.019060677632646874,
+        "making_above_break3": 0.014711409820269923,
+        "making_above_break3_hi": 0.13739950098327594,
+        "making_above_break3_lo": -0.09725890568507922,
+        "making_corner3": -0.002563232615223881,
+        "making_corner3_hi": 0.2682140507562412,
+        "making_corner3_lo": -0.2751124899667198,
+        "making_hi": 0.03142186890702701,
+        "making_lo": -0.06953204338212576,
+        "making_long_two": -0.1166562111278259,
+        "making_long_two_hi": 0.011917023932140865,
+        "making_long_two_lo": -0.2481273758685231,
+        "making_rim": 0.04310190029051985,
+        "making_rim_hi": 0.1184987360236473,
+        "making_rim_lo": -0.03254866193814559,
+        "making_short_two": -0.10060565322351657,
+        "making_short_two_hi": -0.019762318623002356,
+        "making_short_two_lo": -0.1795058639594257,
+        "n_games": 39,
+        "n_shots": 2335,
+        "n_team_seasons": 36,
+        "n_team_seasons_dropped": 0,
+        "selection": -0.03159020918535813,
+        "selection_hi": -0.014711754609371913,
+        "selection_lo": -0.04802804903441659,
+        "share_of_syr_fga_kept": 1.0,
+        "spec": "min baseline shots = 250",
+        "tilt_above_break3": 1.041959849365758,
+        "tilt_above_break3_hi": 1.1171911675221027,
+        "tilt_above_break3_lo": 0.9693436553523684,
+        "tilt_corner3": 0.3744762891864848,
+        "tilt_corner3_hi": 0.5357726102782395,
+        "tilt_corner3_lo": 0.21982804370638162,
+        "tilt_long_two": 1.021750037258513,
+        "tilt_long_two_hi": 1.2090201060528671,
+        "tilt_long_two_lo": 0.8622631685616786,
+        "tilt_rim": 0.9205346916804504,
+        "tilt_rim_hi": 1.0158670741826534,
+        "tilt_rim_lo": 0.824595617440612,
+        "tilt_short_two": 1.4507782642672615,
+        "tilt_short_two_hi": 1.642314888183132,
+        "tilt_short_two_lo": 1.2752024746896913
+      },
+      {
+        "making": -0.023229993694068588,
+        "making_above_break3": -0.00547159648527238,
+        "making_above_break3_hi": 0.11763066400033213,
+        "making_above_break3_lo": -0.1260137061725496,
+        "making_corner3": 0.008583500528565826,
+        "making_corner3_hi": 0.2879694563214745,
+        "making_corner3_lo": -0.282345562082263,
+        "making_hi": 0.028550307541527067,
+        "making_lo": -0.07789730250176068,
+        "making_long_two": -0.13836859051538028,
+        "making_long_two_hi": 0.022979565844336643,
+        "making_long_two_lo": -0.28853645872509354,
+        "making_rim": 0.0598649272526022,
+        "making_rim_hi": 0.13763961954378143,
+        "making_rim_lo": -0.02894206554903902,
+        "making_short_two": -0.10849419925493964,
+        "making_short_two_hi": -0.023892923991074747,
+        "making_short_two_lo": -0.19992513543482443,
+        "n_games": 33,
+        "n_shots": 1984,
+        "n_team_seasons": 30,
+        "n_team_seasons_dropped": 6,
+        "selection": -0.027560576522066633,
+        "selection_hi": -0.007669271617996514,
+        "selection_lo": -0.04631952137342813,
+        "share_of_syr_fga_kept": 0.849678800856531,
+        "spec": "min baseline shots = 400",
+        "tilt_above_break3": 1.0407794790396505,
+        "tilt_above_break3_hi": 1.125387624841662,
+        "tilt_above_break3_lo": 0.9584420299871852,
+        "tilt_corner3": 0.4033898800672696,
+        "tilt_corner3_hi": 0.5989777585092833,
+        "tilt_corner3_lo": 0.22741460221181145,
+        "tilt_long_two": 0.9302729170829244,
+        "tilt_long_two_hi": 1.0813489060443606,
+        "tilt_long_two_lo": 0.7874522812977627,
+        "tilt_rim": 0.9464684100003626,
+        "tilt_rim_hi": 1.048115844692092,
+        "tilt_rim_lo": 0.8474993266586875,
+        "tilt_short_two": 1.429316192983755,
+        "tilt_short_two_hi": 1.6201956436391705,
+        "tilt_short_two_lo": 1.2526321405234857
+      },
+      {
+        "making": -0.009188601137771988,
+        "making_above_break3": 0.03278946529158685,
+        "making_above_break3_hi": 0.14943484415117989,
+        "making_above_break3_lo": -0.08530409477161438,
+        "making_corner3": -0.026234588812260835,
+        "making_corner3_hi": 0.24447525007850893,
+        "making_corner3_lo": -0.29597624815375523,
+        "making_hi": 0.04372682039431941,
+        "making_lo": -0.06237340435477916,
+        "making_long_two": -0.10695798968916133,
+        "making_long_two_hi": 0.028887579856895232,
+        "making_long_two_lo": -0.24680168444311845,
+        "making_rim": 0.04673421052676816,
+        "making_rim_hi": 0.122515306302038,
+        "making_rim_lo": -0.027347951424848985,
+        "making_short_two": -0.09500672842030757,
+        "making_short_two_hi": -0.0164328062781179,
+        "making_short_two_lo": -0.17709058491093244,
+        "n_games": 39,
+        "n_shots": 2335,
+        "n_team_seasons": 39,
+        "n_team_seasons_dropped": 0,
+        "selection": -0.026687622333036256,
+        "selection_hi": -0.009497389125361433,
+        "selection_lo": -0.04303639645957409,
+        "share_of_syr_fga_kept": 1.0,
+        "spec": "venue-matched baseline (team-season-home/away)",
+        "tilt_above_break3": 1.0399892960696786,
+        "tilt_above_break3_hi": 1.1179525711468783,
+        "tilt_above_break3_lo": 0.9659437331827291,
+        "tilt_corner3": 0.383731477080041,
+        "tilt_corner3_hi": 0.5444562340959109,
+        "tilt_corner3_lo": 0.23583335959477658,
+        "tilt_long_two": 1.0026575873992314,
+        "tilt_long_two_hi": 1.1875873186266945,
+        "tilt_long_two_lo": 0.8374190340211836,
+        "tilt_rim": 0.9368957752468718,
+        "tilt_rim_hi": 1.0357653240335982,
+        "tilt_rim_lo": 0.8415759914876417,
+        "tilt_short_two": 1.4013761868006347,
+        "tilt_short_two_hi": 1.5842706638593997,
+        "tilt_short_two_lo": 1.2263281101877617
+      }
+    ]
+  },
+  "backtest": {
+    "min opponent prior FGA = 200": {
+      "league_pps": {
+        "bias": -0.011495612196421546,
+        "mae": 0.1300166865651959,
+        "rmse": 0.17314368957217585
+      },
+      "naive_team_pps": {
+        "bias": 0.026713948653375577,
+        "mae": 0.1188267713829619,
+        "rmse": 0.1593657137492246
+      },
+      "paired": {
+        "corner3_share_actual": 0.032937086159291994,
+        "corner3_share_flat": 0.09256337549601669,
+        "corner3_share_tilt": 0.032807985657714915,
+        "games_where_tilt_beats_naive": 17,
+        "logscore_gain_per_shot": 0.03899741225034091,
+        "logscore_gain_per_shot_ci": [
+          0.01181364454605492,
+          0.06363925221838311
+        ],
+        "mae_diff_tilt_minus_league": -0.01051594426493479,
+        "mae_diff_tilt_minus_league_ci": [
+          -0.024604964759750526,
+          0.0036295998226240057
+        ],
+        "mae_diff_tilt_minus_naive": 0.0006739709172992281,
+        "mae_diff_tilt_minus_naive_ci": [
+          -0.00816502436454962,
+          0.010069616079302054
+        ],
+        "mae_diff_tilt_minus_notilt": 0.0006271469589673549,
+        "mae_diff_tilt_minus_notilt_ci": [
+          -0.007283381221844945,
+          0.009025506671598101
+        ],
+        "mean_actual_pps": 1.031898303425665,
+        "mean_naive_pps": 1.0586122520790402,
+        "mean_tilt_pps": 1.0353372365783122,
+        "n_games": 31,
+        "n_shots": 1871,
+        "short_two_share_actual": 0.21851095684763724,
+        "short_two_share_flat": 0.14189410031306143,
+        "short_two_share_tilt": 0.21118433533733835
+      },
+      "regional_no_tilt": {
+        "bias": 0.02513030252210266,
+        "mae": 0.11887359534129378,
+        "rmse": 0.15995596436563914
+      },
+      "tilt_projection": {
+        "bias": 0.003438933152647263,
+        "mae": 0.11950074230026114,
+        "rmse": 0.15906352047015132
+      }
+    },
+    "min prior Syracuse games = 12": {
+      "league_pps": {
+        "bias": -0.015762216878343324,
+        "mae": 0.1274244974006755,
+        "rmse": 0.17525456635307876
+      },
+      "naive_team_pps": {
+        "bias": 0.028233568699002887,
+        "mae": 0.12024042950906223,
+        "rmse": 0.16464286485978805
+      },
+      "paired": {
+        "corner3_share_actual": 0.037816654479187105,
+        "corner3_share_flat": 0.09532023523132727,
+        "corner3_share_tilt": 0.03325115387975455,
+        "games_where_tilt_beats_naive": 15,
+        "logscore_gain_per_shot": 0.031658271473115465,
+        "logscore_gain_per_shot_ci": [
+          0.002113400401279526,
+          0.05887960580566384
+        ],
+        "mae_diff_tilt_minus_league": -0.007872901211693085,
+        "mae_diff_tilt_minus_league_ci": [
+          -0.024009758803562514,
+          0.007816357363133233
+        ],
+        "mae_diff_tilt_minus_naive": -0.0006888333200797896,
+        "mae_diff_tilt_minus_naive_ci": [
+          -0.010808261477493013,
+          0.009704901172526073
+        ],
+        "mae_diff_tilt_minus_notilt": -0.00021428447390372775,
+        "mae_diff_tilt_minus_notilt_ci": [
+          -0.009194857977504727,
+          0.009110274296287161
+        ],
+        "mean_actual_pps": 1.037544776173935,
+        "mean_naive_pps": 1.0657783448729374,
+        "mean_tilt_pps": 1.0410829949779905,
+        "n_games": 27,
+        "n_shots": 1635,
+        "short_two_share_actual": 0.2104170031110845,
+        "short_two_share_flat": 0.14124170369967767,
+        "short_two_share_tilt": 0.21068903159211363
+      },
+      "regional_no_tilt": {
+        "bias": 0.025699182036885305,
+        "mae": 0.11976588066288614,
+        "rmse": 0.1646330756621743
+      },
+      "tilt_projection": {
+        "bias": 0.003538218804055775,
+        "mae": 0.11955159618898242,
+        "rmse": 0.16317228496207806
+      }
+    },
+    "min prior Syracuse games = 5": {
+      "league_pps": {
+        "bias": -0.016344040648763443,
+        "mae": 0.13189332624494315,
+        "rmse": 0.17555253567255957
+      },
+      "naive_team_pps": {
+        "bias": 0.028524300858619695,
+        "mae": 0.12294596996089317,
+        "rmse": 0.16028177032647195
+      },
+      "paired": {
+        "corner3_share_actual": 0.03462032229784942,
+        "corner3_share_flat": 0.09091943837384305,
+        "corner3_share_tilt": 0.03265034769263274,
+        "games_where_tilt_beats_naive": 19,
+        "logscore_gain_per_shot": 0.03222244247010879,
+        "logscore_gain_per_shot_ci": [
+          0.005630391856518634,
+          0.05762150349566036
+        ],
+        "mae_diff_tilt_minus_league": -0.009136830897310863,
+        "mae_diff_tilt_minus_league_ci": [
+          -0.023043371248746208,
+          0.005527546993423527
+        ],
+        "mae_diff_tilt_minus_naive": -0.00018947461326086358,
+        "mae_diff_tilt_minus_naive_ci": [
+          -0.009766512447473572,
+          0.009711560337634113
+        ],
+        "mae_diff_tilt_minus_notilt": -0.0006522999196779971,
+        "mae_diff_tilt_minus_notilt_ci": [
+          -0.008737112405310181,
+          0.00773253783741224
+        ],
+        "mean_actual_pps": 1.0351396901257068,
+        "mean_naive_pps": 1.0636639909843266,
+        "mean_tilt_pps": 1.037765849286595,
+        "n_games": 34,
+        "n_shots": 2044,
+        "short_two_share_actual": 0.21806930530112817,
+        "short_two_share_flat": 0.14389304658581448,
+        "short_two_share_tilt": 0.2142085971132615
+      },
+      "regional_no_tilt": {
+        "bias": 0.025342353823949768,
+        "mae": 0.1234087952673103,
+        "rmse": 0.1614997890357785
+      },
+      "tilt_projection": {
+        "bias": 0.0026261591608883784,
+        "mae": 0.12275649534763229,
+        "rmse": 0.16063796343239664
+      }
+    },
+    "primary (all prior games)": {
+      "league_pps": {
+        "bias": -0.011495612196421546,
+        "mae": 0.1300166865651959,
+        "rmse": 0.17314368957217585
+      },
+      "naive_team_pps": {
+        "bias": 0.026713948653375577,
+        "mae": 0.1188267713829619,
+        "rmse": 0.1593657137492246
+      },
+      "paired": {
+        "corner3_share_actual": 0.032937086159291994,
+        "corner3_share_flat": 0.09256337549601669,
+        "corner3_share_tilt": 0.032807985657714915,
+        "games_where_tilt_beats_naive": 17,
+        "logscore_gain_per_shot": 0.03899741225034091,
+        "logscore_gain_per_shot_ci": [
+          0.013459489350767179,
+          0.06356773453103813
+        ],
+        "mae_diff_tilt_minus_league": -0.01051594426493479,
+        "mae_diff_tilt_minus_league_ci": [
+          -0.024527841074021624,
+          0.004324629190450415
+        ],
+        "mae_diff_tilt_minus_naive": 0.0006739709172992281,
+        "mae_diff_tilt_minus_naive_ci": [
+          -0.008507737137419926,
+          0.00984707077405789
+        ],
+        "mae_diff_tilt_minus_notilt": 0.0006271469589673549,
+        "mae_diff_tilt_minus_notilt_ci": [
+          -0.007576375526936503,
+          0.008769195723004861
+        ],
+        "mean_actual_pps": 1.031898303425665,
+        "mean_naive_pps": 1.0586122520790402,
+        "mean_tilt_pps": 1.0353372365783122,
+        "n_games": 31,
+        "n_shots": 1871,
+        "short_two_share_actual": 0.21851095684763724,
+        "short_two_share_flat": 0.14189410031306143,
+        "short_two_share_tilt": 0.21118433533733835
+      },
+      "regional_no_tilt": {
+        "bias": 0.02513030252210266,
+        "mae": 0.11887359534129378,
+        "rmse": 0.15995596436563914
+      },
+      "tilt_projection": {
+        "bias": 0.003438933152647263,
+        "mae": 0.11950074230026114,
+        "rmse": 0.15906352047015132
+      }
+    },
+    "same-season prior games only": {
+      "league_pps": {
+        "bias": -0.023626314032042545,
+        "mae": 0.12764545360968646,
+        "rmse": 0.17071618419732285
+      },
+      "naive_team_pps": {
+        "bias": 0.011277078042391404,
+        "mae": 0.11488096729534848,
+        "rmse": 0.1472881079209281
+      },
+      "paired": {
+        "corner3_share_actual": 0.034570039738604605,
+        "corner3_share_flat": 0.09581834049387276,
+        "corner3_share_tilt": 0.03374620825122319,
+        "games_where_tilt_beats_naive": 15,
+        "logscore_gain_per_shot": 0.03693779076557786,
+        "logscore_gain_per_shot_ci": [
+          0.007880960955415508,
+          0.0633708634754558
+        ],
+        "mae_diff_tilt_minus_league": -0.014028720396605686,
+        "mae_diff_tilt_minus_league_ci": [
+          -0.028914205423958967,
+          0.0008851904150133808
+        ],
+        "mae_diff_tilt_minus_naive": -0.0012642340822677004,
+        "mae_diff_tilt_minus_naive_ci": [
+          -0.01196463898877449,
+          0.009663323941437475
+        ],
+        "mae_diff_tilt_minus_notilt": 0.0006679838416511706,
+        "mae_diff_tilt_minus_notilt_ci": [
+          -0.007768757820980093,
+          0.009437730134230842
+        ],
+        "mean_actual_pps": 1.0438454092451848,
+        "mean_naive_pps": 1.0551224872875762,
+        "mean_tilt_pps": 1.030453511137604,
+        "n_games": 29,
+        "n_shots": 1764,
+        "short_two_share_actual": 0.21236329927752565,
+        "short_two_share_flat": 0.14328560401716234,
+        "short_two_share_tilt": 0.21414143344080136
+      },
+      "regional_no_tilt": {
+        "bias": 0.008626166035346989,
+        "mae": 0.1129487493714296,
+        "rmse": 0.14756010448989673
+      },
+      "tilt_projection": {
+        "bias": -0.013391898107580711,
+        "mae": 0.11361673321308077,
+        "rmse": 0.14785341626430532
+      }
+    }
+  },
+  "data_validation": {
+    "assisted_share_min_month": 0.5098406747891284,
+    "assisted_share_of_made_fg": 0.5217595924921101,
+    "box_3pa_exact_match_rate": 0.9903086862885858,
+    "box_fga_exact_match_rate": 0.9863603732950467,
+    "box_fga_total_official": 163732,
+    "box_fga_total_plays": 163143,
+    "box_fgm_exact_match_rate": 0.9917444364680545,
+    "box_fta_exact_match_rate": 0.9946159368269921,
+    "duplicate_game_play_ids": 0,
+    "duplicate_game_seq": 0,
+    "earliest_game_date": "2025-11-03",
+    "fg_same_clock_shooter_text_and_xy": 9,
+    "fg_same_clock_shooter_text_other_play": 100,
+    "fga_at_x_boundary_0_or_50": 80,
+    "fga_at_y_equals_0": 5870,
+    "fga_missing_coords_overall": 0.0,
+    "fga_missing_coords_usable_games": 0.0,
+    "games_box_ok": 1354,
+    "games_excluded_box": 39,
+    "games_excluded_coords": 0,
+    "games_usable": 1354,
+    "latest_game_date": "2026-11-26",
+    "n_fga": 163199,
+    "n_games": 1393,
+    "n_shooting_plays": 217719,
+    "n_team_games": 2786,
+    "pts_attempted_3_not_text_three": 25,
+    "pts_attempted_raw_zero_fga": 978,
+    "pts_attempted_raw_zero_that_are_threes_by_text": 340,
+    "shooter_name_parse_rate": 0.9999754900458949,
+    "team_games_fga_mismatch": 38,
+    "team_games_fga_mismatch_mean_abs_diff": 20.973684210526315,
+    "team_games_fga_plays_fewer_than_box": 25,
+    "team_games_fga_plays_more_than_box": 13
+  },
+  "geometry_validation": {
+    "checks": [
+      {
+        "check": "fit stability: hoop_y range across the two seasons",
+        "expectation": "<= 0.3 units",
+        "passed": true,
+        "value": 0.0
+      },
+      {
+        "check": "fit stability: arc radius range across the two seasons",
+        "expectation": "<= 0.3 units",
+        "passed": true,
+        "value": 0.03300000000000125
+      },
+      {
+        "check": "fit stability: hoop_y range across seasons, halves AND months",
+        "expectation": "<= 0.3 units",
+        "passed": false,
+        "value": 0.6500000000000001
+      },
+      {
+        "check": "fit stability: arc radius range across seasons, halves AND months",
+        "expectation": "<= 0.3 units",
+        "passed": false,
+        "value": 0.6979999999999968
+      },
+      {
+        "check": "fit stability: arc TOP (hoop_y + radius) range across all refits",
+        "expectation": "<= 0.3 units",
+        "passed": true,
+        "value": 0.07800000000000296
+      },
+      {
+        "check": "scale cross-check |arc - corner| (units/ft)",
+        "expectation": "<= 0.03",
+        "passed": true,
+        "value": 0.0008680570027688184
+      },
+      {
+        "check": "fitted scale vs 1.0 (coordinates ~ feet)",
+        "expectation": "within 0.9-1.1",
+        "passed": true,
+        "value": 1.016237051325933
+      },
+      {
+        "check": "arc/corner break distance from hoop (ft) vs NCAA 4.6 ft",
+        "expectation": "4.0-5.2 ft",
+        "passed": true,
+        "value": 4.667772092816564
+      },
+      {
+        "check": "fitted baseline_y vs min observed y",
+        "expectation": "min y within 2 units of baseline",
+        "passed": true,
+        "value": -3.785244519461144
+      },
+      {
+        "check": "two/three label agrees with fitted line (all FGA)",
+        "expectation": ">= 0.98",
+        "passed": true,
+        "value": 0.9964612116107459
+      },
+      {
+        "check": "labelled 3PA inside fitted line",
+        "expectation": "<= 0.02",
+        "passed": true,
+        "value": 0.008839275901590442
+      },
+      {
+        "check": "labelled 2PA beyond fitted line",
+        "expectation": "<= 0.005",
+        "passed": true,
+        "value": 0.0
+      },
+      {
+        "check": "label agreement, line fitted on 2025-26 applied to 2026-27",
+        "expectation": ">= 0.98",
+        "passed": true,
+        "value": 0.9962223421478683
+      },
+      {
+        "check": "dunks beyond 6 ft",
+        "expectation": "<= 0.05",
+        "passed": true,
+        "value": 0.010102489019033675
+      },
+      {
+        "check": "tip shots beyond 6 ft",
+        "expectation": "<= 0.05",
+        "passed": true,
+        "value": 0.0
+      },
+      {
+        "check": "layups beyond 10 ft",
+        "expectation": "<= 0.03",
+        "passed": true,
+        "value": 0.0020558959431677083
+      },
+      {
+        "check": "jump shots inside 2 ft",
+        "expectation": "<= 0.03",
+        "passed": true,
+        "value": 0.0040737109181517685
+      },
+      {
+        "check": "median made-dunk location vs fitted hoop (ft)",
+        "expectation": "<= 1.5 ft",
+        "passed": true,
+        "value": 0.44281007016311835
+      },
+      {
+        "check": "FGA beyond fitted baseline (y < baseline - 0.5)",
+        "expectation": "<= 0.005",
+        "passed": true,
+        "value": 3.771355299382755e-05
+      },
+      {
+        "check": "FGA at x boundary (0 or 50)",
+        "expectation": "<= 0.002",
+        "passed": true,
+        "value": 0.0004902761889197581
+      },
+      {
+        "check": "FGA at y==0 (integer-grid bin, not clamping)",
+        "expectation": "informational",
+        "passed": true,
+        "value": 0.035853017712798724
+      },
+      {
+        "check": "FGA excluded as backcourt (y >= 47) or no shooter",
+        "expectation": "informational",
+        "passed": true,
+        "value": 53.0
+      },
+      {
+        "check": "every region has >= 3% of FGA",
+        "expectation": ">= 0.03",
+        "passed": true,
+        "value": 0.08590518812777352
+      },
+      {
+        "check": "max change in any region tilt under perturbed geometry",
+        "expectation": "<= 0.10",
+        "passed": true,
+        "value": 0.05575003725851313
+      }
+    ],
+    "classification": {
+      "agree": 0.9964612116107459,
+      "n": 159094,
+      "threes_inside_line": 0.008839275901590442,
+      "twos_beyond_line": 0.0
+    },
+    "classification_out_of_sample": {
+      "agree": 0.9962223421478683,
+      "n": 31501,
+      "threes_inside_line": 0.0092859929769801,
+      "twos_beyond_line": 0.0
+    },
+    "failed": [
+      "fit stability: hoop_y range across seasons, halves AND months",
+      "fit stability: arc radius range across seasons, halves AND months"
+    ],
+    "fga_analysis": 159094,
+    "geometry": {
+      "arc_radius": 22.50558573866411,
+      "baseline_y": -3.785244519461144,
+      "break_y": 6.293562947865387,
+      "corner_xc": 22.0,
+      "fit_arc_edge_std": 0.11089135507060141,
+      "hoop_x": 25.0,
+      "hoop_y": 1.5500000000000032,
+      "scale": 1.016237051325933,
+      "scale_from_arc": 1.016237051325933,
+      "scale_from_corner": 1.015368994323164
+    },
+    "n_checks": 24,
+    "n_dropped_backcourt_or_no_shooter": 53,
+    "n_failed": 2,
+    "n_fga_analysis": 159094,
+    "n_fga_usable_games": 159147,
+    "region_share": {
+      "above_break3": 0.3144430336782028,
+      "corner3": 0.08590518812777352,
+      "long_two": 0.11325379964046413,
+      "rim": 0.3278627729518398,
+      "short_two": 0.15853520560171974
+    },
+    "stability": {
+      "2025-26": {
+        "arc_radius": 22.506,
+        "corner_xc": 22.0,
+        "hoop_y": 1.55,
+        "scale_from_arc": 1.016,
+        "scale_from_corner": 1.015
+      },
+      "2026-27": {
+        "arc_radius": 22.539,
+        "corner_xc": 22.0,
+        "hoop_y": 1.55,
+        "scale_from_arc": 1.018,
+        "scale_from_corner": 1.015
+      },
+      "first half": {
+        "arc_radius": 22.489,
+        "corner_xc": 22.0,
+        "hoop_y": 1.6,
+        "scale_from_arc": 1.015,
+        "scale_from_corner": 1.015
+      },
+      "monthly": {
+        "2025-11": {
+          "arc_radius": 22.612,
+          "corner_xc": 22.0,
+          "hoop_y": 1.45
+        },
+        "2025-12": {
+          "arc_radius": 22.511,
+          "corner_xc": 22.0,
+          "hoop_y": 1.5
+        },
+        "2026-01": {
+          "arc_radius": 22.489,
+          "corner_xc": 22.0,
+          "hoop_y": 1.6
+        },
+        "2026-02": {
+          "arc_radius": 21.914,
+          "corner_xc": 22.0,
+          "hoop_y": 2.1
+        },
+        "2026-11": {
+          "arc_radius": 22.539,
+          "corner_xc": 22.0,
+          "hoop_y": 1.55
+        }
+      },
+      "second half": {
+        "arc_radius": 21.946,
+        "corner_xc": 22.0,
+        "hoop_y": 2.1,
+        "scale_from_arc": 0.991,
+        "scale_from_corner": 1.015
+      },
+      "tilt_under_perturbed_geometry": {
+        "base": {
+          "above_break3": 1.042,
+          "corner3": 0.374,
+          "long_two": 1.022,
+          "rim": 0.921,
+          "short_two": 1.451
+        },
+        "hoop_y +0.55": {
+          "above_break3": 1.042,
+          "corner3": 0.374,
+          "long_two": 0.966,
+          "rim": 0.946,
+          "short_two": 1.424
+        },
+        "hoop_y -0.55": {
+          "above_break3": 1.034,
+          "corner3": 0.363,
+          "long_two": 1.065,
+          "rim": 0.866,
+          "short_two": 1.424
+        },
+        "scale 0.97": {
+          "above_break3": 1.042,
+          "corner3": 0.374,
+          "long_two": 1.054,
+          "rim": 0.903,
+          "short_two": 1.404
+        },
+        "scale 1.05": {
+          "above_break3": 1.042,
+          "corner3": 0.374,
+          "long_two": 0.981,
+          "rim": 0.92,
+          "short_two": 1.459
+        }
+      }
+    }
+  },
+  "model": {
+    "calibration_chronological_max_abs_gap": 0.015095693417659484,
+    "chronological/constant": {
+      "auc": 0.5,
+      "brier": 0.24698435790269735,
+      "logloss": 0.6871047169954891,
+      "n": 124483.0
+    },
+    "chronological/location": {
+      "auc": 0.6442112029712465,
+      "brier": 0.2266230741920715,
+      "logloss": 0.6440235400756207,
+      "n": 124483.0
+    },
+    "chronological/location+shooter": {
+      "auc": 0.6452383745831356,
+      "brier": 0.2265522838832349,
+      "logloss": 0.643847354419791,
+      "n": 124483.0
+    },
+    "grouped_cv/constant": {
+      "auc": 0.5,
+      "brier": 0.24672751396450215,
+      "logloss": 0.6865878543099605,
+      "n": 156759.0
+    },
+    "grouped_cv/location": {
+      "auc": 0.64716340907744,
+      "brier": 0.22576848669768568,
+      "logloss": 0.6422008281767669,
+      "n": 156759.0
+    },
+    "grouped_cv/location+shooter": {
+      "auc": 0.6489128280156397,
+      "brier": 0.22549033028204338,
+      "logloss": 0.6415754382782797,
+      "n": 156759.0
+    },
+    "n_baseline_fga": 156759,
+    "n_baseline_games": 1354,
+    "season_split/constant": {
+      "auc": 0.5,
+      "brier": 0.24609923667112796,
+      "logloss": 0.685326075732351,
+      "n": 31081.0
+    },
+    "season_split/location": {
+      "auc": 0.6539494717380481,
+      "brier": 0.22432874421486648,
+      "logloss": 0.6392691695916903,
+      "n": 31081.0
+    },
+    "season_split/location+shooter": {
+      "auc": 0.6561290454196373,
+      "brier": 0.22407853922549578,
+      "logloss": 0.6387452336803685,
+      "n": 31081.0
+    }
+  },
+  "reports": {
+    "150": {
+      "baseline_pps": 1.046340933390394,
+      "delta": -0.02717076177129507,
+      "delta_hi": -0.004613468223025489,
+      "delta_lo": -0.05935335990214672,
+      "fga": 411,
+      "games": 7,
+      "pdf": "outputs/scouting_duke.pdf",
+      "projected_pps": 1.0191701716190988,
+      "team": "Duke Blue Devils",
+      "team_id": "150"
+    },
+    "201": {
+      "baseline_pps": 1.055816608777917,
+      "delta": -0.032351088138390605,
+      "delta_hi": 0.0072877496031005075,
+      "delta_lo": -0.0696700800318014,
+      "fga": 407,
+      "games": 7,
+      "pdf": "outputs/scouting_oklahoma.pdf",
+      "projected_pps": 1.0234655206395264,
+      "team": "Oklahoma Sooners",
+      "team_id": "201"
+    }
+  },
+  "tests": {
+    "n_collected": 40,
+    "unit_failed": 0,
+    "unit_passed": 32
+  }
+}

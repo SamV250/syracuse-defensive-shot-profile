@@ -1,0 +1,25 @@
+check,value,expectation,passed
+fit stability: hoop_y range across the two seasons,0.0,<= 0.3 units,True
+fit stability: arc radius range across the two seasons,0.03300000000000125,<= 0.3 units,True
+"fit stability: hoop_y range across seasons, halves AND months",0.6500000000000001,<= 0.3 units,False
+"fit stability: arc radius range across seasons, halves AND months",0.6979999999999968,<= 0.3 units,False
+fit stability: arc TOP (hoop_y + radius) range across all refits,0.07800000000000296,<= 0.3 units,True
+scale cross-check |arc - corner| (units/ft),0.0008680570027688184,<= 0.03,True
+fitted scale vs 1.0 (coordinates ~ feet),1.016237051325933,within 0.9-1.1,True
+arc/corner break distance from hoop (ft) vs NCAA 4.6 ft,4.667772092816564,4.0-5.2 ft,True
+fitted baseline_y vs min observed y,-3.785244519461144,min y within 2 units of baseline,True
+two/three label agrees with fitted line (all FGA),0.9964612116107459,>= 0.98,True
+labelled 3PA inside fitted line,0.008839275901590442,<= 0.02,True
+labelled 2PA beyond fitted line,0.0,<= 0.005,True
+"label agreement, line fitted on 2025-26 applied to 2026-27",0.9962223421478683,>= 0.98,True
+dunks beyond 6 ft,0.010102489019033675,<= 0.05,True
+tip shots beyond 6 ft,0.0,<= 0.05,True
+layups beyond 10 ft,0.0020558959431677083,<= 0.03,True
+jump shots inside 2 ft,0.0040737109181517685,<= 0.03,True
+median made-dunk location vs fitted hoop (ft),0.44281007016311835,<= 1.5 ft,True
+FGA beyond fitted baseline (y < baseline - 0.5),3.771355299382755e-05,<= 0.005,True
+FGA at x boundary (0 or 50),0.0004902761889197581,<= 0.002,True
+"FGA at y==0 (integer-grid bin, not clamping)",0.035853017712798724,informational,True
+FGA excluded as backcourt (y >= 47) or no shooter,53.0,informational,True
+every region has >= 3% of FGA,0.08590518812777352,>= 0.03,True
+max change in any region tilt under perturbed geometry,0.05575003725851313,<= 0.10,True
