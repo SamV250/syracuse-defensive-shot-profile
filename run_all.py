@@ -42,6 +42,7 @@ def main():
     step("backtest", [py, "backtest.py"])
     step("scouting reports", [py, "report.py", *a.teams])
     step("report previews", [py, "render_previews.py"])
+    step("independent verification", [py, "verify_independent.py"])
     # unit tests first (they do not read generated docs), then docs, then the full suite
     up, uf, _ = pytest_counts(["--ignore=tests/test_outputs_consistency.py"])
     n = subprocess.run([py, "-m", "pytest", "tests", "--collect-only", "-q", "-p", "no:cacheprovider"], capture_output=True, text=True).stdout

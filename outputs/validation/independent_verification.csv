@@ -1,0 +1,53 @@
+check,independent,reported,tolerance,passed,note
+"total FGA, all games (plays table)",163199.0,163199.0,0.0,True,
+games usable (box-score reconciled),1354.0,1354.0,0.0,True,
+"analysis FGA (usable games, y<47, shooter id)",159094.0,159094.0,0.0,True,
+venues flagged by the coordinate gate,1.0,1.0,0.0,True,flagged: 183
+FGA at coordinate-valid venues,156292.0,156292.0,0.0,True,
+Syracuse-faced games at valid venues,15.0,15.0,0.0,True,
+Syracuse-faced FGA,2335.0,2335.0,0.0,True,
+Syracuse-faced games,39.0,39.0,0.0,True,
+opponent team-seasons in main spec,36.0,36.0,0.0,True,
+baseline FGA (not defended by Syracuse),156759.0,156759.0,0.0,True,
+share vs Syracuse: three,0.36231263383297646,0.3623126338329764,1e-09,True,
+share vs other defenses: three,0.40091478001263087,0.4009147800126308,1e-09,True,
+share vs Syracuse: close_type,0.3991434689507495,0.3991434689507495,1e-09,True,
+share vs other defenses: close_type,0.3778730407823474,0.3778730407823474,1e-09,True,
+share vs Syracuse: jumper2,0.2385438972162741,0.2385438972162741,1e-09,True,
+share vs other defenses: jumper2,0.22121217920502173,0.2212121792050217,1e-09,True,
+main selection,-0.002481360188237762,-0.00248136018823778,1e-09,True,
+main making,-0.047099941356160746,-0.04709994135616075,1e-09,True,
+main ppa,-0.04958130154439851,-0.049581301544398534,1e-09,True,
+main tilt_three,0.8900621374955056,0.8900621374955056,1e-09,True,
+main tilt_close_type,1.052579753869206,1.052579753869206,1e-09,True,
+main tilt_jumper2,1.1160960963204865,1.1160960963204865,1e-09,True,
+season 2025-26 only: ppa,-0.041662946245839626,-0.04166294624583963,1e-09,True,
+season 2025-26 only: tilt_three,0.8903376196418175,0.8903376196418175,1e-09,True,
+season 2026-27 only: ppa,-0.08568523106044684,-0.08568523106044679,1e-09,True,
+season 2026-27 only: tilt_three,0.888882937587176,0.888882937587176,1e-09,True,
+min baseline 50: ppa,-0.04958130154439851,-0.049581301544398534,1e-09,True,
+min baseline 100: ppa,-0.04958130154439851,-0.049581301544398534,1e-09,True,
+min baseline 250: ppa,-0.04958130154439851,-0.049581301544398534,1e-09,True,
+min baseline 400: ppa,-0.050014032777144675,-0.05001403277714469,1e-09,True,
+jump-shot making effect (pts/attempt),-0.14931199565279027,-0.14931199565279027,1e-09,True,
+bootstrap CI lo: ppa,-0.10286382088776753,-0.10584019159805033,0.008,True,"independent bootstrap, 2000 draws, different seed"
+bootstrap CI hi: ppa,0.008128279633455754,0.008801186893159825,0.008,True,"independent bootstrap, 2000 draws, different seed"
+bootstrap CI lo: selection,-0.01135544127379757,-0.011417138383842777,0.006,True,"independent bootstrap, 2000 draws, different seed"
+bootstrap CI hi: selection,0.006380321990791225,0.006080655350125986,0.006,True,"independent bootstrap, 2000 draws, different seed"
+bootstrap CI lo: making,-0.0970415492143929,-0.10001500705093211,0.008,True,"independent bootstrap, 2000 draws, different seed"
+bootstrap CI hi: making,0.006583480991908843,0.007234560838634936,0.008,True,"independent bootstrap, 2000 draws, different seed"
+bootstrap CI lo: tilt_three,0.8371059699016015,0.8417463300018427,0.012,True,"independent bootstrap, 2000 draws, different seed"
+bootstrap CI hi: tilt_three,0.9445074415338571,0.9402162309750147,0.012,True,"independent bootstrap, 2000 draws, different seed"
+bootstrap CI lo: tilt_jumper2,1.017403350896549,1.0186305667358988,0.02,True,"independent bootstrap, 2000 draws, different seed"
+bootstrap CI hi: tilt_jumper2,1.2206782798765874,1.2227826333573606,0.02,True,"independent bootstrap, 2000 draws, different seed"
+backtest games,29.0,29.0,0.0,True,
+backtest MAE tilt projection,0.1133169287148407,0.1133169287148407,1e-09,True,
+backtest MAE naive team PPS,0.11488949400202146,0.11488949400202146,1e-09,True,
+backtest MAE difference,-0.0015725652871807633,-0.001572565287180738,1e-09,True,
+backtest log-score gain / shot,0.003294140698435878,0.003294140698435886,1e-09,True,
+backtest_games.csv rows,29.0,29.0,0.0,True,
+CSV vs JSON: ppa,-0.0495813015443985,-0.049581301544398534,1e-12,True,
+draws CSV vs JSON CI: tilt_three lo,0.8417463300018427,0.8417463300018427,1e-09,True,
+joint draws: rows,3000.0,3000.0,0.0,True,
+PDF Duke Blue Devils: key numbers present,1.0,1.0,0.0,True,"baseline, projected, three-point tilt appear on page 1"
+PDF Oklahoma Sooners: key numbers present,1.0,1.0,0.0,True,"baseline, projected, three-point tilt appear on page 1"

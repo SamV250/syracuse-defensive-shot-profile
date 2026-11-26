@@ -1,0 +1,8 @@
+{
+  "sha256": "da0692769ad181402d2b9707578da6695de57cb9794c95eac14c313f67452536",
+  "n_plays": 217719,
+  "n_games": 1393,
+  "data_cutoff": "2026-11-26",
+  "latest_game_date": "2026-11-26",
+  "pandas": "2.2.3"
+}

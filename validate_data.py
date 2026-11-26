@@ -7,6 +7,10 @@ that the analysis uses to decide which games enter location-based models.
 
 Run: python3 validate_data.py   -> writes outputs/validation/*.csv and merges results.json
 """
+import argparse
+import hashlib
+import json
+
 import numpy as np
 import pandas as pd
 
@@ -19,6 +23,7 @@ SHOT_COLUMNS = {
     "shooter_id": "object", "shooter_name": "object", "period": "int", "clock": "object",
     "type": "object", "text": "object", "made": "bool", "points_attempted_raw": "float",
     "is3": "bool", "assisted": "bool", "x": "float", "y": "float",
+    "home_score": "float", "away_score": "float",
 }
 
 
@@ -69,18 +74,36 @@ def team_game_counts(shots, games):
     return tg
 
 
+def venue_table(shots, games):
+    """Per-venue (home team) coordinate sanity, geometry-free: share of three-point attempts that fall in the raw
+    corner zone. Real venues sit around 0.15-0.25."""
+    fg = shots[shots.type.isin(C.FG_TYPES) & shots.is3 & shots.x.notna()].copy()
+    fg["raw_corner"] = (fg.y <= C.RAW_CORNER_Y_MAX) & ((fg.x - 25).abs() >= C.RAW_CORNER_X_MIN)
+    per = fg.groupby("game_id").agg(n3=("raw_corner", "size"), corner=("raw_corner", "mean")).reset_index()
+    per = per.merge(games[["game_id", "home_id"]], on="game_id")
+    per = per[per.n3 >= C.VENUE_MIN_3PA]
+    v = per.groupby("home_id").agg(games=("corner", "size"), mean_corner=("corner", "mean"),
+                                   zero_corner_games=("corner", lambda s: int((s == 0).sum())))
+    v["flagged"] = (v.games >= C.VENUE_MIN_GAMES) & (v.mean_corner < C.VENUE_MIN_CORNER_SHARE)
+    return v
+
+
 def game_table(shots, games, tg):
-    """Per-game usability flags. A game is usable for location models only if it reconciles to the box
-    score (FGA, FGM, 3PA, 3PM for both teams) AND >=95% of its field goals carry coordinates."""
+    """Per-game usability flags. `usable`: reconciles to the box score (FGA, FGM, 3PA, 3PM, both teams) AND >=95% of
+    field goals carry coordinates. `usable_xy`: additionally the game's venue passes the coordinate-validity gate;
+    only these games may be used for any location-based (x, y) analysis."""
     fg = shots[shots.type.isin(C.FG_TYPES)]
     cov = fg.groupby("game_id").apply(lambda d: d.x.notna().mean(), include_groups=False).rename("coord_coverage")
     ok = tg.groupby("game_id").apply(
         lambda d: bool(d.box_fga.notna().all() and (d.d_fga == 0).all() and (d.d_fgm == 0).all()
                        and (d.d_3pa == 0).all() and (d.d_3pm == 0).all()), include_groups=False).rename("box_ok")
-    g = games[["game_id", "date", "season"]].merge(cov, on="game_id", how="left").merge(ok, on="game_id", how="left")
+    g = games[["game_id", "date", "season", "home_id"]].merge(cov, on="game_id", how="left").merge(ok, on="game_id", how="left")
     g["coord_coverage"] = g.coord_coverage.fillna(0)
     g["box_ok"] = g.box_ok.fillna(False)
     g["usable"] = g.box_ok & (g.coord_coverage >= C.MIN_GAME_COORD_COVERAGE)
+    flagged = set(venue_table(shots, games).query("flagged").index)
+    g["venue_xy_ok"] = ~g.home_id.isin(flagged)
+    g["usable_xy"] = g.usable & g.venue_xy_ok
     return g
 
 
@@ -88,7 +111,24 @@ def audit(shots, games):
     tg = team_game_counts(shots, games)
     gt = game_table(shots, games, tg)
     fg = shots[shots.type.isin(C.FG_TYPES)]
+    vt = venue_table(shots, games)
+    flagged_ids = list(vt[vt.flagged].index)
+    syr_games = set(fg[fg.def_team_id == C.SYRACUSE_ID].game_id)
+    flagged_games = set(gt[~gt.venue_xy_ok].game_id)
+    fg3 = fg[fg.is3 & fg.x.notna()]
+    at_flag = fg3[fg3.game_id.isin(flagged_games)]
     res = {
+        "venue_n_venues": int(len(vt)), "venue_median_corner_share": float(vt[vt.games >= C.VENUE_MIN_GAMES].mean_corner.median()),
+        "venue_p05_corner_share": float(vt[vt.games >= C.VENUE_MIN_GAMES].mean_corner.quantile(0.05)),
+        "venue_flagged_ids": [str(x) for x in flagged_ids],
+        "venue_flagged_mean_corner_share": [float(vt.loc[i, "mean_corner"]) for i in flagged_ids],
+        "venue_flagged_games": int(len(flagged_games)),
+        "venue_flagged_zero_corner_games": int(vt.loc[flagged_ids, "zero_corner_games"].sum()) if flagged_ids else 0,
+        "zero_corner_games_all_venues": int(vt.zero_corner_games.sum()),
+        "syracuse_faced_games_total": int(len(syr_games & set(gt[gt.usable].game_id))),
+        "syracuse_faced_games_xy_valid": int(len(syr_games & set(gt[gt.usable_xy].game_id))),
+        "flagged_venue_3pa_below_y10_share": float((at_flag.y < 10).mean()) if len(at_flag) else None,
+        "other_venue_3pa_below_y10_share": float((fg3[~fg3.game_id.isin(flagged_games)].y < 10).mean()),
         "n_games": int(len(games)), "n_shooting_plays": int(len(shots)), "n_fga": int(len(fg)),
         "n_team_games": int(len(tg)),
         "box_fga_exact_match_rate": float((tg.d_fga == 0).mean()),
@@ -122,17 +162,41 @@ def audit(shots, games):
     return res, tg, gt
 
 
-def main():
+def data_manifest(shots, games):
+    """Content fingerprint of the frozen snapshot: SHA-256 over the sorted (game, play) rows of the columns the analysis uses.
+    Pinned pandas (requirements.txt) makes the hash reproducible; a mismatch means ESPN data changed since the snapshot."""
+    cols = ["game_id", "play_id", "team_id", "type", "made", "is3", "x", "y"]
+    d = shots[cols].sort_values(["game_id", "play_id"]).reset_index(drop=True)
+    h = pd.util.hash_pandas_object(d, index=False).to_numpy().tobytes()
+    return dict(sha256=hashlib.sha256(h).hexdigest(), n_plays=int(len(d)), n_games=int(games.game_id.nunique()),
+                data_cutoff=C.DATA_CUTOFF, latest_game_date=str(games.date.max().date()), pandas=pd.__version__)
+
+
+def main(freeze=False):
     shots, games = load_raw()
     assert_valid(shots, games)
     res, tg, gt = audit(shots, games)
+    man = data_manifest(shots, games)
+    frozen_path = C.DOCS / "data_manifest.json"
+    if freeze:
+        C.DOCS.mkdir(exist_ok=True)
+        frozen_path.write_text(json.dumps(man, indent=2))
+    frozen = json.loads(frozen_path.read_text()) if frozen_path.exists() else None
+    res["manifest_sha256"] = man["sha256"]
+    res["manifest_matches_frozen_snapshot"] = bool(frozen and frozen["sha256"] == man["sha256"])
+    res["manifest_frozen_sha256"] = frozen["sha256"] if frozen else None
+    if frozen and not res["manifest_matches_frozen_snapshot"]:
+        print("WARNING: live data differ from the frozen snapshot (docs/data_manifest.json): results may differ from the committed outputs.")
     (C.OUT / "validation").mkdir(parents=True, exist_ok=True)
     tg.to_csv(C.OUT / "validation/box_score_reconciliation.csv", index=False)
     gt.to_csv(C.OUT / "validation/game_usability.csv", index=False)
+    venue_table(shots, games).to_csv(C.OUT / "validation/venue_coordinate_check.csv")
     results.update("data_validation", res)
     for k, v in res.items():
         print(f"{k:50s} {v}")
 
 
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--freeze", action="store_true", help="write docs/data_manifest.json from the current data")
+    main(ap.parse_args().freeze)

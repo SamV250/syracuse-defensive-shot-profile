@@ -140,6 +140,7 @@ def parse_game(gid, s):
             is3=bool(p.get("pointsAttempted") == 3 or THREE_RE.search(text)),
             assisted=bool(ASSIST_RE.search(text)),
             x=float(x) if has_xy else np.nan, y=float(y) if has_xy else np.nan,
+            home_score=p.get("homeScore"), away_score=p.get("awayScore"),  # score AFTER the play
         ))
     game = dict(game_id=gid, date=date, season=season, n_plays=len(s["plays"]),
                 home_id=next((t for t, h in teams.items() if h == "home"), None),
@@ -186,6 +187,12 @@ def main(workers=4):
             games.append(g)
             if i % 200 == 0:
                 print(f"  {i}/{len(game_ids)}", flush=True)
+    def name(tid):
+        d = get(f"{C.ESPN_BASE}/teams/{tid}")
+        return tid, (d["team"]["displayName"] if d else None)
+    with ThreadPoolExecutor(workers) as ex:
+        names = {t: n for t, n in ex.map(name, universe) if n}
+    (C.PROCESSED / "teams.json").write_text(json.dumps(names, indent=1, sort_keys=True))
     df = pd.DataFrame(shots)
     gm = pd.DataFrame(games)
     df.to_parquet(C.PROCESSED / "shots.parquet", index=False)

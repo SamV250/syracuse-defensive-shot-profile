@@ -25,6 +25,14 @@ DOCS = Path("docs")
 
 # ---- data-quality policy ------------------------------------------------------------------------
 MIN_GAME_COORD_COVERAGE = 0.95      # a game is used for location analysis only if >=95% of FGA have x,y
+# Venue coordinate-validity gate. Discovered in the release audit: at ONE venue (Syracuse's home arena) ESPN's
+# shot coordinates are not comparable to the other 188 venues (no corner-three locations; rim attempts spread outward).
+# Geometry-free test: raw corner zone = three-point attempt with y <= 5 and |x - 25| >= 20.
+RAW_CORNER_Y_MAX = 5.0
+RAW_CORNER_X_MIN = 20.0
+VENUE_MIN_GAMES = 5                 # venue needs this many games with >= VENUE_MIN_3PA three-point attempts
+VENUE_MIN_3PA = 10
+VENUE_MIN_CORNER_SHARE = 0.05       # venue mean raw-corner share of 3PA below this => coordinates not comparable
 FG_TYPES = ("JumpShot", "LayUpShot", "DunkShot", "TipShot")
 FT_TYPES = ("MadeFreeThrow",)       # ESPN labels missed free throws with this type too
 
@@ -45,6 +53,10 @@ MIN_BASELINE_SHOTS = 150            # opponent team-season needs this many non-S
 MIN_BASELINE_SENSITIVITY = (50, 100, 150, 250, 400)
 BACKTEST_MIN_PRIOR_SYR_GAMES = 8
 BACKTEST_MIN_OPP_PRIOR_FGA = 100
+
+# Coordinate-free shot categories (valid at every venue; used for the headline analysis and the scouting projection)
+CATS = ["three", "close_type", "jumper2"]
+CAT_LABEL = {"three": "Three-point attempt", "close_type": "Layup / dunk / tip", "jumper2": "Two-point jump shot"}
 
 REGIONS = ["rim", "short_two", "long_two", "corner3", "above_break3"]
 REGION_LABEL = {"rim": "Rim (<=4 ft)", "short_two": "Short non-rim 2 (4-10 ft)",

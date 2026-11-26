@@ -20,7 +20,7 @@ import results
 
 def main():
     df, geo, gt, meta = F.load_analysis()
-    d = df
+    d = df[df.xy_valid]
     rows = []
 
     def add(check, value, expectation, ok):
@@ -31,13 +31,15 @@ def main():
     for name, sub in [(C.SEASON_LABEL[s], d[d.season == s]) for s in C.SEASONS] + [
             ("first half", d[d.date < d.date.median()]), ("second half", d[d.date >= d.date.median()])]:
         g = G.fit(sub)
-        stab[name] = {k: round(float(g[k]), 3) for k in ("hoop_y", "arc_radius", "corner_xc", "scale_from_arc", "scale_from_corner")}
+        stab[name] = {k: round(float(g[k]), 3) for k in ("hoop_y", "arc_radius", "corner_xc_measured", "scale_from_arc", "scale_from_corner")}
+        stab[name]["n_fga"] = int(len(sub))
     # monthly refits (months with enough shots): hoop_y and R trade off along hoop_y + R ~ const (arc top)
     monthly = {}
     for per, sub in d.groupby(d.date.dt.tz_localize(None).dt.to_period("M")):
         if len(sub) >= 20000:
             g = G.fit(sub)
-            monthly[str(per)] = {k: round(float(g[k]), 3) for k in ("hoop_y", "arc_radius", "corner_xc")}
+            monthly[str(per)] = {k: round(float(g[k]), 3) for k in ("hoop_y", "arc_radius", "corner_xc_measured")}
+            monthly[str(per)]["n_fga"] = int(len(sub))
     stab["monthly"] = monthly
     by_season = [v for k, v in stab.items() if k in {C.SEASON_LABEL[s] for s in C.SEASONS}]
     hy_s = [v["hoop_y"] for v in by_season]
@@ -54,8 +56,8 @@ def main():
     add("scale cross-check |arc - corner| (units/ft)", abs(geo["scale_from_arc"] - geo["scale_from_corner"]), "<= 0.03",
         abs(geo["scale_from_arc"] - geo["scale_from_corner"]) <= 0.03)
     add("fitted scale vs 1.0 (coordinates ~ feet)", geo["scale"], "within 0.9-1.1", 0.9 <= geo["scale"] <= 1.1)
-    add("arc/corner break distance from hoop (ft) vs NCAA 4.6 ft",
-        (geo["break_y"] - geo["hoop_y"]) / geo["scale"], "4.0-5.2 ft", 4.0 <= (geo["break_y"] - geo["hoop_y"]) / geo["scale"] <= 5.2)
+    add("measured corner line vs rulebook-derived corner line (units; integer grid = +/-0.5)",
+        abs(geo["corner_xc_measured"] - geo["corner_xc"]), "<= 0.7", abs(geo["corner_xc_measured"] - geo["corner_xc"]) <= 0.7)
     add("fitted baseline_y vs min observed y", geo["baseline_y"], "min y within 2 units of baseline", abs(d.y.min() - geo["baseline_y"]) <= 2.0)
 
     cc = G.classification_check(d, geo)
@@ -90,7 +92,7 @@ def main():
     # impact test: do perturbed geometries (within the observed refit spread) change the Syracuse tilts?
     import scouting as SC
     R = C.REGIONS
-    base_t, _ = SC.paired_tilt(d[d.vs_syr], d[~d.vs_syr])
+    base_t, _ = SC.paired_tilt(d[d.vs_syr], d[~d.vs_syr], col="region", groups=R)
     alts = {"hoop_y +0.55": dict(hoop_y=geo["hoop_y"] + 0.55), "hoop_y -0.55": dict(hoop_y=geo["hoop_y"] - 0.55),
             "scale 0.97": dict(scale=0.97), "scale 1.05": dict(scale=1.05)}
     impact = {}
@@ -98,7 +100,7 @@ def main():
         g2 = {**geo, **ov}
         g2["break_y"] = g2["hoop_y"] + float(np.sqrt(max(g2["arc_radius"] ** 2 - g2["corner_xc"] ** 2, 0)))
         d2 = G.add_geometry(d, g2)
-        t2, _ = SC.paired_tilt(d2[d2.vs_syr], d2[~d2.vs_syr])
+        t2, _ = SC.paired_tilt(d2[d2.vs_syr], d2[~d2.vs_syr], col="region", groups=R)
         impact[name] = {r: round(float(t2[i]), 3) for i, r in enumerate(R)}
     worst = max(abs(impact[n][r] - base_t[i]) for n in impact for i, r in enumerate(R))
     add("max change in any region tilt under perturbed geometry", float(worst), "<= 0.10", worst <= 0.10)
