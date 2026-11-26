@@ -7,9 +7,9 @@
     "limitation": "Inspected by the auditing model, not a human; other PDF viewers/fonts not tested"
   },
   "post_push_rendering": {
-    "status": "NOT VERIFIED",
-    "evidence": "README/PDF rendering on GitHub (desktop and mobile widths) not yet checked at the time this file was generated",
-    "limitation": "PDFs are US-letter documents with 7-9 pt text; on a phone they need zooming"
+    "status": "PARTIAL",
+    "evidence": "Checked on GitHub in the built-in browser at commits 679d2a9 and 005cdcf: desktop width and an emulated 375x812 mobile viewport. README image loaded (980 px wide) and all 8 README links resolve (a PDF blob page returned HTTP 429 only under rapid scripted fetching; it opens normally in the browser and its raw URL returns 200). The mobile check at 679d2a9 found the three-column findings table clipped at 375 px; it was replaced by bullets in 005cdcf and rechecked on mobile and desktop: README renders cleanly in both.",
+    "limitation": "Emulated viewport only (no physical phone). The report preview embedded in the README shrinks to illegible text at phone width (the PDFs use 7-9 pt text on US-letter pages), so phone readers must tap through and zoom; the README's own text carries the headline findings for that reason"
   },
   "python311": {
     "status": "PASS",
@@ -23,5 +23,5 @@
   },
   "hygiene_status": "PASS",
   "hygiene_evidence": "`test_no_local_paths_or_credentials_committed` scans every tracked text file (57 tracked files in total, including images and PDFs) (no local paths or tokens; the ESPN endpoints are unauthenticated); `test_no_stale_outputs` and the preview test pass; `git ls-files` shows no temporary files; `data/` and caches are gitignored; the README commands were executed verbatim in the clean clones; no manual steps are required",
-  "verdict": "**READY WITH CAVEATS.** No unresolved critical or high-severity defect remains: the critical data defect (non-comparable coordinates at Syracuse's home arena) was found, gated and the headline rebuilt on coordinate-free categories; leakage paths were closed and are covered by regression tests (three mutation-checked); every headline number was re-derived by separately written code (52/52) and the project reproduces byte-for-byte from a clean clone on Python 3.13 and 3.11. Caveats a reader must keep in mind: (1) two supported findings only, on 39 games, as associations, with no scheme labels; (2) the scouting projection could not be shown to forecast better than an opponent's own record; (3) 2 monthly geometry-stability checks still fail (exploratory location tier only); (4) location analysis against Syracuse rests on 15 away games and shows nothing; (5) phone readability of the PDFs and GitHub rendering are not yet verified (see table)."
+  "verdict": "**READY WITH CAVEATS.** No unresolved critical or high-severity defect remains: the critical data defect (non-comparable coordinates at Syracuse's home arena) was found, gated and the headline rebuilt on coordinate-free categories; leakage paths were closed and are covered by regression tests (three mutation-checked); every headline number was re-derived by separately written code (52/52) and the project reproduces byte-for-byte from a clean clone on Python 3.13 and 3.11. Caveats a reader must keep in mind: (1) two supported findings only, on 39 games, as associations, with no scheme labels; (2) the scouting projection could not be shown to forecast better than an opponent's own record; (3) 2 monthly geometry-stability checks still fail (exploratory location tier only); (4) location analysis against Syracuse rests on 15 away games and shows nothing; (5) the PDFs are letter-page documents whose text is too small to read on a phone without zooming (GitHub rendering of the README itself was verified on desktop and an emulated phone)."
 }
