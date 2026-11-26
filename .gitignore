@@ -1,0 +1,6 @@
+data/
+__pycache__/
+*.pyc
+outputs/_chart.png
+outputs/*.parquet
+.DS_Store
