@@ -122,16 +122,16 @@ def render_readme(res):
     three_o, three_s = a["league_ppa_by_category"], None
     s3 = pd.read_csv(C.OUT / "adjusted_tilt.csv", index_col="category").loc["three"]
     j = pd.read_csv(C.OUT / "adjusted_tilt.csv", index_col="category").loc["jumper2"]
-    rep_lines = "\n".join(f"- **{r['team']}**: [PDF](outputs/scouting_{r['team'].split()[0].lower()}.pdf), preview "
-                          f"[page 1](docs/previews/scouting_{r['team'].split()[0].lower()}_p1.png) / [page 2](docs/previews/scouting_{r['team'].split()[0].lower()}_p2.png)"
-                          for r in reps.values())
+    rep_lines = " · ".join(f"**{r['team']}** ([PDF](outputs/scouting_{r['team'].split()[0].lower()}.pdf), "
+                           f"[page 1](docs/previews/scouting_{r['team'].split()[0].lower()}_p1.png), [page 2](docs/previews/scouting_{r['team'].split()[0].lower()}_p2.png))"
+                           for r in reps.values())
     return f"""# Syracuse Defensive Shot Profile & Opponent Scouting
 
 *Independent analysis of public ESPN play-by-play through **{C.DATA_CUTOFF}**. Not affiliated with Syracuse University or ESPN. All points are per field-goal attempt, not per possession.*
 
 [![Oklahoma scouting report, page 1](docs/previews/scouting_oklahoma_p1.png)](outputs/scouting_oklahoma.pdf)
 
-**More examples:** {rep_lines.replace(chr(10), ' · ')} · [all numbers and checks](docs/VALIDATION.md) · [release audit](docs/RELEASE_AUDIT.md)
+**Reports:** {rep_lines} · [all numbers and checks](docs/VALIDATION.md) · [release audit](docs/RELEASE_AUDIT.md)
 
 ## The problem and why it matters
 
@@ -420,7 +420,7 @@ After gating that venue and rebuilding the headline on coordinate-free shot cate
 - Home/away split of the old location-based selection effect: {sg(-0.045)} at Syracuse vs {sg(0.001)} on the road, which is what exposed the artifact (computed during the audit with the old code; the old numbers are in `docs/audit_baseline_results.json`).
 - Old joint (hoop_y, radius) geometry search varied by up to 1.05 / 0.89 units across seasons while every landmark was stable: weak identification, replaced by a landmark-based solve.
 - Independent-verification first run: 1 mismatch (comparing the analysis-FGA count with the valid-venue subset); corrected check.
-- Chronological blocks changed sample size from 124,483 to {res['model']['chronological/constant']['n']:.0f} test FGA after cutting blocks on calendar days and gating the venue.
+- Chronological blocks changed sample size from 124,483 to {res['model']['chronological/constant']['n']:,.0f} test FGA after cutting blocks on calendar days and gating the venue.
 - Assist wording changed mid-2025-26 in ESPN's text (fixed earlier and guarded by an assertion).
 
 ## Commands executed

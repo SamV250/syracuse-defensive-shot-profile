@@ -1,0 +1,27 @@
+{
+  "repo_description_status": "PASS",
+  "repo_description_evidence": "Updated with `gh repo edit` at the start of the audit; `gh repo view` now returns: \"Opponent shot profiles against Syracuse (public ESPN play-by-play, 2025-27): shot-quality model, team-season-adjusted shot-selection analysis, walk-forward backtest, two-page scouting reports. Descriptive; no scheme labels.\"",
+  "visual_inspection": {
+    "status": "PASS",
+    "evidence": "All 4 pages (Oklahoma p1-p2, Duke p1-p2) were rendered from the committed PDFs with pypdfium2 and viewed after the final regeneration; `test_previews_are_rendered_from_the_final_pdfs` proves the committed PNGs are pixel-identical to the PDFs. Defects found by inspection and fixed: overlapping column headers (2 tables), chart legend overlapping a bar, '-0.000', overflow to 3-4 pages, a stale 3-page layout. Charts exist only inside the PDFs (no separate figure files).",
+    "limitation": "Inspected by the auditing model, not a human; other PDF viewers/fonts not tested"
+  },
+  "post_push_rendering": {
+    "status": "NOT VERIFIED",
+    "evidence": "README/PDF rendering on GitHub (desktop and mobile widths) not yet checked at the time this file was generated",
+    "limitation": "PDFs are US-letter documents with 7-9 pt text; on a phone they need zooming"
+  },
+  "python311": {
+    "status": "PASS",
+    "evidence": "Fresh clone of fc3a15b, new Python 3.11.9 virtualenv, `pip install -r requirements-dev.txt`, `run_all.py --skip-ingest`: 59 tests passed; results.json and README byte-identical to the Python 3.13 run; PDFs identical in text and pixels",
+    "limitation": "Python 3.12 and non-macOS platforms not tested"
+  },
+  "clean_clone": {
+    "status": "PASS",
+    "evidence": "Fresh clone of fc3a15b, new virtualenv (Python 3.13.2), `pip install -r requirements-dev.txt`, `python3 run_all.py` with an empty cache: 1,393 games / 217,719 shooting plays re-downloaded (0 failures); 52/52 independent checks and 59/59 tests passed; every CSV, results.json, README and VALIDATION.md byte-identical to the committed files; PDFs identical in text and pixels (only embedded metadata differs)",
+    "limitation": "Run at commit fc3a15b; later commits only add audit/attestation documents. Exact reproduction assumes ESPN has not revised history (the data fingerprint matched at audit time)"
+  },
+  "hygiene_status": "PASS",
+  "hygiene_evidence": "`test_no_local_paths_or_credentials_committed` scans every tracked text file (57 tracked files in total, including images and PDFs) (no local paths or tokens; the ESPN endpoints are unauthenticated); `test_no_stale_outputs` and the preview test pass; `git ls-files` shows no temporary files; `data/` and caches are gitignored; the README commands were executed verbatim in the clean clones; no manual steps are required",
+  "verdict": "**READY WITH CAVEATS.** No unresolved critical or high-severity defect remains: the critical data defect (non-comparable coordinates at Syracuse's home arena) was found, gated and the headline rebuilt on coordinate-free categories; leakage paths were closed and are covered by regression tests (three mutation-checked); every headline number was re-derived by separately written code (52/52) and the project reproduces byte-for-byte from a clean clone on Python 3.13 and 3.11. Caveats a reader must keep in mind: (1) two supported findings only, on 39 games, as associations, with no scheme labels; (2) the scouting projection could not be shown to forecast better than an opponent's own record; (3) 2 monthly geometry-stability checks still fail (exploratory location tier only); (4) location analysis against Syracuse rests on 15 away games and shows nothing; (5) phone readability of the PDFs and GitHub rendering are not yet verified (see table)."
+}

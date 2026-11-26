@@ -4,7 +4,7 @@
 
 [![Oklahoma scouting report, page 1](docs/previews/scouting_oklahoma_p1.png)](outputs/scouting_oklahoma.pdf)
 
-**More examples:** - **Duke Blue Devils**: [PDF](outputs/scouting_duke.pdf), preview [page 1](docs/previews/scouting_duke_p1.png) / [page 2](docs/previews/scouting_duke_p2.png) · - **Oklahoma Sooners**: [PDF](outputs/scouting_oklahoma.pdf), preview [page 1](docs/previews/scouting_oklahoma_p1.png) / [page 2](docs/previews/scouting_oklahoma_p2.png) · [all numbers and checks](docs/VALIDATION.md) · [release audit](docs/RELEASE_AUDIT.md)
+**Reports:** **Duke Blue Devils** ([PDF](outputs/scouting_duke.pdf), [page 1](docs/previews/scouting_duke_p1.png), [page 2](docs/previews/scouting_duke_p2.png)) · **Oklahoma Sooners** ([PDF](outputs/scouting_oklahoma.pdf), [page 1](docs/previews/scouting_oklahoma_p1.png), [page 2](docs/previews/scouting_oklahoma_p2.png)) · [all numbers and checks](docs/VALIDATION.md) · [release audit](docs/RELEASE_AUDIT.md)
 
 ## The problem and why it matters
 
