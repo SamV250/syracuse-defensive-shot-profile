@@ -14,12 +14,10 @@ report for any upcoming opponent: what they usually do, how Syracuse opponents' 
 
 ## What the data show (verified; 52/52 independent re-computations match)
 
-| Finding | Estimate | How sure |
-|---|---|---|
-| Opponents take fewer threes against Syracuse | **0.89x** their usual three-point share (CI 0.84-0.94); 36.2% of attempts vs 40.1%, i.e. about 4 percentage points | **Supported**: same in both seasons, at home and away, with opponent clustering and garbage time removed. Among the lowest of 18 ACC defenses (rank 2) |
-| Opponents' two-point jump shots go in less often than expected | **-0.149 points per attempt** ([-0.237, -0.063]), about 7 percentage points of FG% | **Supported**: negative in every specification; lowest of 18 ACC defenses (others: median -0.031); Holm p = 0.006 |
-| All shots: actual points per attempt vs the team's own norm | -0.050 ([-0.106, +0.009]) | **Suggestive only**: CI includes 0; other ACC defenses average -0.028, so not distinguishable from facing any ACC defense |
-| Points expected from the shot *mix* alone | -0.002 ([-0.011, +0.006]) | Fewer threes are replaced by two-point jumpers and close shots; the swap is worth about zero |
+- **Opponents take fewer threes against Syracuse: SUPPORTED.** 0.89x their usual three-point share (CI 0.84-0.94): 36.2% of attempts vs 40.1%, about 4 percentage points. Same in both seasons, at home and away, with opponent clustering and with garbage time removed; rank 2 lowest of 18 ACC defenses.
+- **Opponents' two-point jump shots go in less often than expected: SUPPORTED.** -0.149 points per attempt (CI [-0.237, -0.063]), about 7 percentage points of FG%. Negative in every specification; lowest of 18 ACC defenses (others' median -0.031); Holm p = 0.006.
+- **All shots, actual points per attempt vs the team's own norm: SUGGESTIVE ONLY.** -0.050 (CI [-0.106, +0.009], includes 0); other ACC defenses average -0.028, so it is not distinguishable from facing any ACC defense.
+- **Points expected from the shot mix alone: no change** (-0.002, CI [-0.011, +0.006]). Fewer threes are replaced by two-point jumpers and close shots, and the swap is worth about zero.
 
 **Not claimed:** that these possessions were zone possessions (the data have no scheme labels), that Syracuse's defense *caused* the differences (association only), anything about turnovers, free throws, rebounds or possessions.
 
